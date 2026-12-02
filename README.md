@@ -8,7 +8,7 @@ Entry for the [One Pack, One Seriously Upgraded Bowl](https://make.fun/c/u-gentl
 
 ## The recipe
 
-996 characters: a broth boost with exact amounts (stock powder, soy, sugar, chili oil, sesame oil, lime), jammy egg plus shredded chicken, spinach and sprouts, timed steps with heat levels, two variations (creamy coconut-curry and sour-spicy tom yum), and three tips covering richness, balance, and the anti-soggy pull-early trick.
+996 characters: a dan dan upgrade — peanut-butter, chili-crisp, black-vinegar and Sichuan-pepper paste whisked smooth in the bowl, browned minced chicken, a jammy poached egg, bok choy and sprouts, crushed-peanut and sesame toppings, timed one-pot steps with heat levels, two variations (vegan tofu and dry dan dan), and three tips covering richness, balance, and the anti-soggy pull-early trick.
 
 ## How it works
 
